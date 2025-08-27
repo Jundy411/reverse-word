@@ -17,7 +17,7 @@ inputWord.addEventListener("keypress", (event) => {
 function value() {
   let value = inputWord.value;
   if (value === "") {
-    alert("maaf tidak boleh kosong");
+    Swal.fire("Sorry, empty not allowed");
     word.innerText = "your word here";
   } else {
     word.innerText = reverse(value);
