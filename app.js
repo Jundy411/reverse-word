@@ -3,10 +3,13 @@ const word = document.getElementById("word");
 const button = document.querySelector(".button");
 const alerts = document.querySelector("#alert");
 
+//button handle
 button.addEventListener("click", (e) => {
   e.preventDefault();
   value();
 });
+
+//enter handle
 inputWord.addEventListener("keypress", (event) => {
   if (event.key === "Enter") {
     event.preventDefault();
@@ -24,6 +27,8 @@ function value() {
     inputWord.value = "";
   }
 }
+
+//reverse method
 function reverse(word) {
   return word.split("").reverse("").join("");
 }
