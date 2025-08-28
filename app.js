@@ -20,7 +20,7 @@ inputWord.addEventListener("keypress", (event) => {
 function value() {
   let value = inputWord.value;
   if (value === "") {
-    Swal.fire("Sorry, empty not allowed");
+    Swal.fire("Sorry, Empty form not allowed");
     word.innerText = "your word here";
   } else {
     word.innerText = reverse(value);
